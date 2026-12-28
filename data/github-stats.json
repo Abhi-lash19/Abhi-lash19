@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T06:39:05.987586+00:00",
+  "generated_at": "2026-12-28T07:28:42.954497+00:00",
   "source": "https://api.github.com/users/Abhi-lash19/repos",
   "scope": "Owned public repositories; project repositories exclude forks and the profile repository. Archived repositories remain included.",
   "repositories": [
@@ -48,6 +48,22 @@
       "language_bytes": {
         "JavaScript": 69219,
         "HTML": 2496
+      }
+    },
+    {
+      "name": "chitragupta",
+      "url": "https://github.com/Abhi-lash19/chitragupta",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "project": true,
+      "language_bytes": {
+        "Python": 2606259,
+        "TypeScript": 1765499,
+        "JavaScript": 13217,
+        "CSS": 13036,
+        "Dockerfile": 3669,
+        "Shell": 1740
       }
     },
     {

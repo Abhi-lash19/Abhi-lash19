@@ -9,7 +9,7 @@
 <a href="mailto:abhilashkumargiri63@gmail.com"><img src="assets/social/mail.svg" width="144" alt="Email" /></a>
 </p>
 
-<picture><source media="(max-width: 600px)" srcset="assets/stats/summary-mobile.svg" /><img src="assets/stats/summary.svg" width="100%" alt="19 public repositories; 18 public project repositories; 6 featured projects; 32 distinct technologies shown." /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/stats/summary-mobile.svg" /><img src="assets/stats/summary.svg" width="100%" alt="20 public repositories; 19 public project repositories; 6 featured projects; 32 distinct technologies shown." /></picture>
 
 <picture><source media="(max-width: 600px)" srcset="assets/mindset-mobile.svg" /><img src="assets/mindset.svg" width="100%" alt="A Builder&#x27;s Mindset. I build the tools I wish I had. I use AI to explore ideas, then test them on real problems. When something breaks, I want to understand why." /></picture>
 
@@ -45,11 +45,11 @@
 
 ### ▥ GitHub Insights
 
-<picture><source media="(max-width: 600px)" srcset="assets/stats/commits-mobile.svg" /><img src="assets/stats/commits.svg" width="100%" alt="383 commits authored in 2026, 31.9 per month across 12 elapsed calendar months, and 546 lifetime. Distinct commits linked to my GitHub author ID on default branches of my 19 owned public non-fork repositories, as of 2026-12-27." /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/stats/commits-mobile.svg" /><img src="assets/stats/commits.svg" width="100%" alt="419 commits authored in 2026, 34.9 per month across 12 elapsed calendar months, and 582 lifetime. Distinct commits linked to my GitHub author ID on default branches of my 20 owned public non-fork repositories, as of 2026-12-28." /></picture>
 
 <p align="center">
-<a href="docs/METRICS.md"><picture><source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg" /><img src="assets/stats/languages.svg" width="420" alt="Language bytes: Python: 1567050, JavaScript: 374874, TypeScript: 293938, HTML: 32967, EJS: 21074, CSS: 18244, HCL: 10527, Shell: 3024, Dockerfile: 2479, Java: 2336, Jupyter Notebook: 1361, PLpgSQL: 1190, Makefile: 907" /></picture></a>
-<a href="docs/METRICS.md"><picture><source media="(max-width: 600px)" srcset="assets/stats/repositories-mobile.svg" /><img src="assets/stats/repositories.svg" width="420" alt="Repositories by primary language: JavaScript: 6, Python: 5, TypeScript: 2, HCL: 2, HTML: 1, Java: 1, CSS: 1" /></picture></a>
+<a href="docs/METRICS.md"><picture><source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg" /><img src="assets/stats/languages.svg" width="420" alt="Language bytes: Python: 4173309, TypeScript: 2059437, JavaScript: 388091, HTML: 32967, CSS: 31280, EJS: 21074, HCL: 10527, Dockerfile: 6148, Shell: 4764, Java: 2336, Jupyter Notebook: 1361, PLpgSQL: 1190, Makefile: 907" /></picture></a>
+<a href="docs/METRICS.md"><picture><source media="(max-width: 600px)" srcset="assets/stats/repositories-mobile.svg" /><img src="assets/stats/repositories.svg" width="420" alt="Repositories by primary language: JavaScript: 6, Python: 6, TypeScript: 2, HCL: 2, HTML: 1, Java: 1, CSS: 1" /></picture></a>
 </p>
 
 ### ↝ Contribution Journey
