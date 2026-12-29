@@ -1,7 +1,7 @@
 {
   "account": "Abhi-lash19",
   "account_id": 114879092,
-  "as_of": "2026-12-28T12:58:24+05:30",
+  "as_of": "2026-12-29T13:12:41+05:30",
   "timezone": "Asia/Kolkata",
   "year": 2026,
   "elapsed_calendar_months": 12,
@@ -17,11 +17,11 @@
     0,
     36,
     19,
-    0
+    4
   ],
-  "year_to_date": 419,
-  "monthly_average": 34.9,
-  "lifetime": 582,
+  "year_to_date": 423,
+  "monthly_average": 35.2,
+  "lifetime": 586,
   "repositories": [
     {
       "name": "3d-portfolio",
@@ -32,7 +32,7 @@
     {
       "name": "Abhi-lash19",
       "branch": "main",
-      "tip": "174d3142465e4a480b8913da7b25218a9522e566",
+      "tip": "4cf6d4e290faa4d571189401d8f586c9738136ed",
       "attributed_commits": 45
     },
     {
@@ -50,8 +50,8 @@
     {
       "name": "chitragupta",
       "branch": "main",
-      "tip": "56b91bfc84f792e0501c9a6089ba06c5008e9240",
-      "attributed_commits": 36
+      "tip": "b4274791864022d4b6a215d23db9c963b7ba066b",
+      "attributed_commits": 40
     },
     {
       "name": "CoreGPT",

@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-28",
+  "snapshot_date": "2026-12-29",
   "public_repositories": 20,
   "project_repositories": 19,
   "featured_projects": 6,
@@ -39,8 +39,8 @@
     "Vector search"
   ],
   "language_bytes": {
-    "Python": 4173309,
-    "TypeScript": 2059437,
+    "Python": 4198013,
+    "TypeScript": 2063707,
     "JavaScript": 388091,
     "HTML": 32967,
     "CSS": 31280,

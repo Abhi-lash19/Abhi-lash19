@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:28:42.954497+00:00",
+  "generated_at": "2026-12-29T07:43:04.207446+00:00",
   "source": "https://api.github.com/users/Abhi-lash19/repos",
   "scope": "Owned public repositories; project repositories exclude forks and the profile repository. Archived repositories remain included.",
   "repositories": [
@@ -58,8 +58,8 @@
       "primary_language": "Python",
       "project": true,
       "language_bytes": {
-        "Python": 2606259,
-        "TypeScript": 1765499,
+        "Python": 2630963,
+        "TypeScript": 1769769,
         "JavaScript": 13217,
         "CSS": 13036,
         "Dockerfile": 3669,
