@@ -45,7 +45,7 @@
 
 ### ▥ GitHub Insights
 
-<picture><source media="(max-width: 600px)" srcset="assets/stats/commits-mobile.svg" /><img src="assets/stats/commits.svg" width="100%" alt="423 commits authored in 2026, 35.2 per month across 12 elapsed calendar months, and 586 lifetime. Distinct commits linked to my GitHub author ID on default branches of my 21 owned public non-fork repositories, as of 2026-12-30." /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/stats/commits-mobile.svg" /><img src="assets/stats/commits.svg" width="100%" alt="423 commits authored in 2026, 35.2 per month across 12 elapsed calendar months, and 586 lifetime. Distinct commits linked to my GitHub author ID on default branches of my 21 owned public non-fork repositories, as of 2026-12-31." /></picture>
 
 <p align="center">
 <a href="docs/METRICS.md"><picture><source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg" /><img src="assets/stats/languages.svg" width="420" alt="Language bytes: Python: 4198013, TypeScript: 2063707, JavaScript: 432047, HTML: 32967, CSS: 31280, EJS: 21074, HCL: 10527, Dockerfile: 6148, Shell: 4764, Java: 2336, Jupyter Notebook: 1361, PLpgSQL: 1190, Makefile: 907" /></picture></a>
