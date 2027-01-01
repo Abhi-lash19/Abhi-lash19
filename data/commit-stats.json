@@ -1,26 +1,15 @@
 {
   "account": "Abhi-lash19",
   "account_id": 114879092,
-  "as_of": "2026-12-31T12:57:11+05:30",
+  "as_of": "2027-01-01T13:11:27+05:30",
   "timezone": "Asia/Kolkata",
-  "year": 2026,
-  "elapsed_calendar_months": 12,
+  "year": 2027,
+  "elapsed_calendar_months": 1,
   "monthly_counts": [
-    114,
-    112,
-    64,
-    13,
-    61,
-    0,
-    0,
-    0,
-    0,
-    36,
-    19,
-    4
+    0
   ],
-  "year_to_date": 423,
-  "monthly_average": 35.2,
+  "year_to_date": 0,
+  "monthly_average": 0.0,
   "lifetime": 586,
   "repositories": [
     {
@@ -32,7 +21,7 @@
     {
       "name": "Abhi-lash19",
       "branch": "main",
-      "tip": "eb43ac99eb8b2e5acd002a9fec7f8e025afaed9c",
+      "tip": "98d0f6693cdf7242113790d36413a914a73f57d3",
       "attributed_commits": 45
     },
     {
